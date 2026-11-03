@@ -19,7 +19,7 @@ thorlabs_C4 = []
 # -------------------------
 # Loop through P1 to P9
 # -------------------------
-for i in range(1, 10):
+for i in range(0, 10):
 
     delta = -0.50 * i
     filename = f"20261013/1013P{i}MD.csv"

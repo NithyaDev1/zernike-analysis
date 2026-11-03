@@ -1,0 +1,110 @@
+Thorlabs Shack-Hartmann Wavefront Sensor
+
+Model                  ,       WFS300-14AR
+Serial Number          ,       M00253102
+
+Date MM-DD-YYYY        ,       10-29-2026
+Time HH:MM:SS          ,       15:53:14
+
+
+*** CAMERA ***
+Camera Type            ,       Thorlabs DCU224M
+Camera SN              ,       4002764580
+Resolution X           ,       768
+Resolution Y           ,       768
+Exposure Time [ms]     ,      13.043
+Master Gain            ,       1.000
+Averages               ,       1
+Average Type           ,       Normal
+
+
+*** BEAM ***
+Beam Center X [mm]     ,       0.233
+Beam Center Y [mm]     ,      -0.192
+Beam Diameter X [mm]   ,       3.807
+Beam Diameter Y [mm]   ,       3.653
+
+
+*** PUPIL ***
+Circular               ,       1
+Use Beam Centroid      ,       1
+Use Beam Dia           ,       0
+Wavefront Calc In Pupil,       0
+Pupil Diameter X [mm]  ,       3.000
+Pupil Diameter Y [mm]  ,       3.000
+Pupil Center X [mm]    ,       0.233
+Pupil Center Y [mm]    ,      -0.192
+
+
+*** ZERNIKE FIT ***
+Zernike Orders Auto    ,       0
+Zernike Orders         ,       4
+Zernike Modes          ,       15
+Unit                   ,       µm
+Index  Order  Frequency  Coefficient
+   1,     0,     0,        4.979
+   2,     1,    -1,       -4.832
+   3,     1,     1,       -0.110
+   4,     2,    -2,       -0.096
+   5,     2,     0,       -0.231
+   6,     2,     2,        0.160
+   7,     3,    -3,        0.027
+   8,     3,    -1,        0.205
+   9,     3,     1,        0.110
+  10,     3,     3,       -0.092
+  11,     4,    -4,       -0.060
+  12,     4,    -2,       -0.035
+  13,     4,     0,       -0.063
+  14,     4,     2,        0.018
+  15,     4,     4,        0.021
+
+Fit Error Mean [arcmin]  ,   1.379e-10
+Fit Error StdDev [arcmin],   1.089e-03
+
+
+*** RMS WAVEFRONT VARIATIONS ***
+Unit                   ,       µm
+Order  Variation
+   0,      4.979
+   1,      4.833
+   2,      0.297
+   3,      0.252
+   4,      0.098
+
+
+*** FOURIER NOTATION ***
+Fourier Order          ,       2
+Fourier M              ,       0.712
+Fourier J0             ,      -0.349
+Fourier J45            ,       0.210
+
+
+*** OPTOMETRIC NOTATION ***
+Optometric Sphere [dpt],       1.119
+Optometric Cyl. [dpt]  ,      -0.814
+Optometric Axis [deg]  ,      74.494
+
+Radius of Curvature[mm],    1403.829
+
+
+*** WAVEFRONT ***
+Reference              ,       User Calibrated Reference
+Unit                   ,       µm
+Wavelength [nm]        ,        633.000
+Type                   ,       Measured
+Calculation Area       ,       entire area
+PV                     ,      15.797
+RMS                    ,       4.660
+RMS weighted           ,       4.430
+Spots X                ,       9
+Spots Y                ,       9
+y / x [mm],    -1.200,    -0.900,    -0.600,    -0.300,     0.000,     0.300,     0.600,     0.900,     1.200,
+     1.200,       NaN,       NaN,       NaN,       NaN,       NaN,       NaN,       NaN,       NaN,       NaN,
+     0.900,       NaN,       NaN,       NaN,     5.362,     5.778,     5.816,     5.609,     5.485,     5.056,
+     0.600,       NaN,       NaN,     3.941,     4.072,     3.987,     3.929,     3.753,     3.698,     3.467,
+     0.300,       NaN,     1.856,     2.027,     2.015,     1.998,     1.982,     1.758,     1.704,     1.489,
+     0.000,       NaN,     0.150,     0.081,     0.012,     0.000,    -0.020,    -0.231,    -0.530,    -0.790,
+    -0.300,       NaN,    -1.892,    -1.932,    -1.982,    -2.044,    -2.108,    -2.154,    -2.379,    -2.600,
+    -0.600,       NaN,    -3.895,    -3.915,    -4.055,    -4.388,    -4.473,    -4.508,    -4.286,    -4.447,
+    -0.900,       NaN,    -6.051,    -6.206,    -6.550,    -7.196,    -7.033,    -6.880,    -6.449,    -6.520,
+    -1.200,       NaN,    -8.473,    -8.806,    -9.387,    -9.980,    -9.227,    -8.809,    -8.663,    -8.634,
