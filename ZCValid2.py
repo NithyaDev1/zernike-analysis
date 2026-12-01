@@ -42,7 +42,7 @@ thorlabs_Z5 = []
 
 for i in positions:
 
-    filename = f"10292026/xyP{i}MD.csv"
+    filename = f"12012026P{i}MD.csv"
 
 
     with open(
